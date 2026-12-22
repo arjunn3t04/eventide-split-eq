@@ -62,3 +62,4 @@ Set the Structural Split crossover before touching any band, and leave it there 
 Eventide and Split EQ are trademarks of Eventide Inc. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Behavior and available controls may differ between releases and platforms.
 
 <!-- m:c8d519e228 -->
+
